@@ -12,11 +12,11 @@
 * pocsuite 框架 -- https://github.com/knownsec/Pocsuite
 
 ## **payloads:**
-[PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
-[metasploit-payloads](https://github.com/rapid7/metasploit-payloads)
-[A collection of Burpsuite Intruder payloads](https://github.com/1N3/IntruderPayloads)
-[xss_payloads](https://github.com/nettitude/xss_payloads)
-[A collection of web attack payloads](https://github.com/foospidy/payloads)
+* [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
+* [metasploit-payloads](https://github.com/rapid7/metasploit-payloads)
+* [A collection of Burpsuite Intruder payloads](https://github.com/1N3/IntruderPayloads)
+* [xss_payloads](https://github.com/nettitude/xss_payloads)
+* [A collection of web attack payloads](https://github.com/foospidy/payloads)
 
 ## **文章：**
 * 《SuperSpider——打造功能强大的爬虫利器》 https://security.tencent.com/index.php/blog/msg/34
